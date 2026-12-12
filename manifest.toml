@@ -5,7 +5,7 @@ name = "mStream"
 description.en = "Music streaming server"
 description.fr = "Serveur de streaming musical"
 
-version = "6.35.1~ynh1"
+version = "6.36.1~ynh1"
 
 maintainers = []
 
@@ -38,8 +38,8 @@ ram.runtime = "450M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/IrosTheBeggar/mStream/archive/refs/tags/v6.35.1.tar.gz"
-        sha256 = "e4381b07721ecb39d3b4c2deb7a2156a7a1201cf4a48110c224c0bfe25d8f445"
+        url = "https://github.com/IrosTheBeggar/mStream/archive/refs/tags/v6.36.1.tar.gz"
+        sha256 = "c31998bce9c6896190a1cbcf56478936848069ce5d510e88467c11bacbf22b84"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.ports]
